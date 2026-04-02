@@ -1,7 +1,7 @@
 # Amazon Sales & Product Analysis – Python
 
 ## Project Overview
-Analyzed 10,000+ Amazon product records using Python and exploratory data analysis (EDA) techniques to uncover pricing trends, customer behavior, and category-wise performance.
+Analyzed 200,000+ Amazon product records using Python and exploratory data analysis (EDA) techniques to uncover pricing trends, customer behavior, and category-wise performance.
 
 ## Key Features
 - Data Cleaning and Preprocessing
